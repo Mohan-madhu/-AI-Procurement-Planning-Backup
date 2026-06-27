@@ -1,0 +1,41 @@
+activity_id,activity_name,resource_code,resource_list,grouping,material_code,material_description,material_item,material_category,unit,rate,lead_time_range,lead_time_days,priority,target_qty
+A1410,Plastering - Ceiling - GF,R-54,"G_Mason, G_Mason(Avg), G_ladder, G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,80
+A1420,Plastering - Ceiling - FF,R-54,"G_Mason, G_Mason(Avg), G_ladder, G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,66
+A1430,Plastering - Ceiling - TF,R-54,"G_Mason, G_Mason(Avg), G_ladder, G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,39
+A1440,Plastering - Internal Walls - GF,R-54,"G_Mason, G_Mason(Avg), G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,159
+A1450,Plastering - Internal Walls - FF,R-54,"G_Mason, G_Mason(Avg), G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,290
+A1460,Plastering - Internal Walls - TF,R-54,"G_Mason, G_Mason(Avg), G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,139
+A1470,Plastering - External Walls - GF,R-54,"G_mason 1st class, G_Mason, G_Mason(Avg), G_ladder, G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,99
+A1480,Plastering - External Walls - FF,R-54,"G_mason 1st class, G_Mason, G_Mason(Avg), G_ladder, G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,100
+A1490,Plastering - External Walls - TF,R-54,"G_mason 1st class, G_Mason, G_Mason(Avg), G_ladder, G_Plaster",Plaster,FIN-PLS-CEM,Cement Plaster,,,,,1-2,2,1,74
+A1500,Rough Cement plastering - GF,R-55,"G_mason 1st class, G_Mason, G_Mason(Avg), G_Rough cement plaster",cement,CON-CEM-OPC43,Cement OPC 43 Grade,,,,,3-5,4,1,51
+A1510,Rough Cement plastering - FF,R-55,"G_mason 1st class, G_Mason, G_Mason(Avg), G_Rough cement plaster",cement,CON-CEM-OPC43,Cement OPC 43 Grade,,,,,3-5,4,1,41
+A1520,Rough Cement plastering - TF,R-55,"G_mason 1st class, G_Mason, G_Mason(Avg), G_Rough cement plaster",cement,CON-CEM-OPC43,Cement OPC 43 Grade,,,,,3-5,4,1,18
+A1560,Ceiling painting (premium emulsion paint) - GF,R-57,"G_painter, G_painter helper, G_ladder, G_Premium emulsion paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,80
+A1570,Ceiling painting (premium emulsion paint) - FF,R-57,"G_painter, G_painter helper, G_ladder, G_Premium emulsion paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,66
+A1580,Ceiling painting (premium emulsion paint) - TF,R-57,"G_painter, G_painter helper, G_ladder, G_Premium emulsion paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,39
+A1590,Internal Walls Painting  (premium emulsion paint) - GF,R-57,"G_painter, G_painter helper, G_Premium emulsion paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,159
+A1600,Internal Walls Painting  (premium emulsion paint) - FF,R-57,"G_painter, G_painter helper, G_Premium emulsion paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,290
+A1610,Internal Walls Painting  (premium emulsion paint) - TF,R-57,"G_painter, G_painter helper, G_Premium emulsion paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,139
+A1620,external Painting (Apex paint) - GF,R-58,"G_painter, G_painter helper, G_ladder, G_Apex paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,99
+A1630,external Painting (Apex paint) - FF,R-58,"G_painter, G_painter helper, G_ladder, G_Apex paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,100
+A1640,external Painting (Apex paint) - TF,R-58,"G_painter, G_painter helper, G_ladder, G_Apex paint",Paint,FIN-PNT-INT,Interior Paint,,,,,2-5,4,1,74
+A1800,Ceramic Floor tiles for toilets - GF,R-61,"G_tile man, G_fixer helper, G_ceramic tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,7
+A1810,Ceramic Floor tiles for toilets - FF,R-61,"G_tile man, G_fixer helper, G_ceramic tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,5
+A1820,Ceramic Floor tiles for toilets - TF,R-61,"G_tile man, G_fixer helper, G_ceramic tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,5
+A1830,Dadooing  -  Ceramic tile - GF,R-61,"G_tile man, G_fixer helper, G_ceramic tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,27
+A1840,Dadooing  -  Ceramic tile - FF,R-61,"G_tile man, G_fixer helper, G_ceramic tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,25
+A1850,Dadooing  -  Ceramic tile - TF,R-61,"G_tile man, G_fixer helper, G_ceramic tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,18
+A1890,Vitrified flooring - FF,R-64,"G_tile man, G_Vitrified tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,8
+A1900,Vitrified flooring - TF,R-64,"G_tile man, G_fixer helper, G_Vitrified tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,35
+A1910,VItrified skirting - FF,R-64,"G_fixer helper, G_Vitrified tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,3
+A1920,VItrified skirting - TF,R-64,"G_fixer helper, G_Vitrified tiles",Tiles,FIN-TIL-FLR,Floor Tiles,,,,,5-12,9,1,3
+A2130,Wooden Window with mosquito mesh Shutter - GF,R-70,"G_Carpenter 1st class, G_Carpenter 2nd class, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,15
+A2140,Wooden Window with mosquito mesh Shutter - FF,R-70,"G_Carpenter 1st class, G_Carpenter 2nd class, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,13
+A2150,Wooden Window with mosquito mesh Shutter - TF,R-70,"G_Carpenter 1st class, G_Carpenter 2nd class, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,12
+A2160,Wooden Ventilator With mesh - GF,R-70,"G_Carpenter 1st class, G_carpenter helper, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,1
+A2170,Wooden Ventilator With mesh - FF,R-70,"G_Carpenter 1st class, G_carpenter helper, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,1
+A2180,Wooden Ventilator With mesh - TF,R-70,"G_Carpenter 1st class, G_carpenter helper, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,2
+A2190,Wooden Fixed window - GF,R-70,"G_Carpenter 2nd class, G_carpenter helper, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,4
+A2200,Wooden Fixed window - FF,R-70,"G_Carpenter 2nd class, G_carpenter helper, G_Wooden window",Window,DOW-WIN-ALU,Aluminium Window,,,,,7-16,12,1,6
+A2520,LED lights for False ceiling,R-76,"G_Electrician, G_electrician helper, G_LED light",LED Light,ELE-LGT-LED,LED Light,,,,,2-5,4,1,25

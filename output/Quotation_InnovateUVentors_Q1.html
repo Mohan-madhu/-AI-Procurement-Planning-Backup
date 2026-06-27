@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quotation – InnovateUVentors</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f4f8;
+      color: #1a1a2e;
+      padding: 40px 20px;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+      overflow: hidden;
+    }
+
+    /* ── HEADER ── */
+    .header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+      color: #ffffff;
+      padding: 36px 48px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .header-left .company-name {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #e2b96f;
+    }
+
+    .header-left .tagline {
+      font-size: 12px;
+      color: #a8b2c1;
+      margin-top: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    .header-right {
+      text-align: right;
+    }
+
+    .header-right .doc-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #e2b96f;
+      text-transform: uppercase;
+    }
+
+    .header-right .doc-ref {
+      font-size: 12px;
+      color: #a8b2c1;
+      margin-top: 6px;
+    }
+
+    /* ── ACCENT BAR ── */
+    .accent-bar {
+      height: 4px;
+      background: linear-gradient(90deg, #e2b96f, #f5d08a, #e2b96f);
+    }
+
+    /* ── BODY ── */
+    .body { padding: 36px 48px; }
+
+    /* ── META GRID ── */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 32px;
+      margin-bottom: 28px;
+      background: #f7f9fc;
+      border: 1px solid #e4e9f0;
+      border-radius: 8px;
+      padding: 20px 24px;
+    }
+
+    .meta-item { display: flex; flex-direction: column; gap: 2px; }
+    .meta-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.8px; color: #7a8699; font-weight: 600; }
+    .meta-value { font-size: 14px; font-weight: 600; color: #1a1a2e; }
+
+    /* ── SECTION HEADING ── */
+    .section-heading {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #0f3460;
+      border-left: 4px solid #e2b96f;
+      padding-left: 10px;
+      margin: 24px 0 12px;
+    }
+
+    /* ── PROJECT DESCRIPTION BOX ── */
+    .desc-box {
+      background: #f7f9fc;
+      border: 1px solid #e4e9f0;
+      border-radius: 8px;
+      padding: 16px 20px;
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: #2d3748;
+    }
+
+    /* ── PRICING TABLE ── */
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+    }
+
+    .pricing-table thead tr {
+      background: #1a1a2e;
+      color: #e2b96f;
+    }
+
+    .pricing-table thead th {
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .pricing-table thead th:last-child { text-align: right; }
+
+    .pricing-table tbody tr {
+      border-bottom: 1px solid #e4e9f0;
+    }
+
+    .pricing-table tbody tr:hover { background: #f7f9fc; }
+
+    .pricing-table tbody td {
+      padding: 13px 16px;
+      color: #2d3748;
+    }
+
+    .pricing-table tbody td:last-child { text-align: right; font-weight: 600; }
+
+    .pricing-table tbody td.sno { width: 50px; color: #7a8699; font-size: 12px; }
+
+    .discount-row td { color: #c0392b !important; background: #fff5f5; }
+    .discount-row td.sno { color: #c0392b !important; }
+
+    .total-row {
+      background: #0f3460 !important;
+    }
+    .total-row td {
+      color: #ffffff !important;
+      font-weight: 700 !important;
+      font-size: 15px;
+      padding: 15px 16px;
+    }
+    .total-row td:last-child { color: #e2b96f !important; font-size: 16px; }
+
+    /* ── AMOUNT IN WORDS ── */
+    .words-box {
+      margin-top: 16px;
+      background: #fffbf0;
+      border: 1px solid #e2b96f;
+      border-radius: 8px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .words-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #7a8699;
+      white-space: nowrap;
+    }
+
+    .words-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: #0f3460;
+      font-style: italic;
+    }
+
+    /* ── PAYMENT SCHEDULE ── */
+    .payment-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .payment-card {
+      border-radius: 8px;
+      padding: 16px 20px;
+      border: 1px solid #e4e9f0;
+    }
+
+    .payment-card.half { background: #f0f7ff; border-color: #b3d1f5; }
+    .payment-card.full { background: #f0fff4; border-color: #b3e6c8; }
+
+    .payment-card .pay-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 700;
+      color: #7a8699;
+    }
+
+    .payment-card .pay-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin: 4px 0 2px;
+    }
+
+    .payment-card .pay-amount {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f3460;
+    }
+
+    .payment-card.half .pay-amount { color: #1a73e8; }
+    .payment-card.full .pay-amount { color: #1e8e4f; }
+
+    .payment-card .pay-due {
+      font-size: 12px;
+      color: #555e6e;
+      margin-top: 6px;
+    }
+
+    .payment-card .pay-due span {
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+
+    /* ── TERMS ── */
+    .terms-list {
+      list-style: none;
+      padding: 0;
+      margin-top: 8px;
+    }
+
+    .terms-list li {
+      font-size: 12.5px;
+      color: #4a5568;
+      padding: 5px 0;
+      padding-left: 18px;
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .terms-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: #e2b96f;
+      font-weight: 700;
+    }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: #1a1a2e;
+      color: #a8b2c1;
+      padding: 20px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      margin-top: 36px;
+    }
+
+    .footer .footer-brand {
+      color: #e2b96f;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .footer .footer-note { color: #7a8699; }
+
+    /* ── SIGNATURE ── */
+    .signature-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 36px;
+      gap: 24px;
+    }
+
+    .sig-block {
+      flex: 1;
+      border-top: 2px solid #e4e9f0;
+      padding-top: 10px;
+    }
+
+    .sig-block .sig-label {
+      font-size: 11px;
+      color: #7a8699;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .sig-block .sig-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-top: 4px;
+    }
+
+    @media print {
+      body { background: white; padding: 0; }
+      .page { box-shadow: none; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-left">
+      <div class="company-name">InnovateUVentors</div>
+      <div class="tagline">Innovation · Technology · Solutions</div>
+    </div>
+    <div class="header-right">
+      <div class="doc-title">Quotation</div>
+      <div class="doc-ref">Ref No: IUV-Q1-2026 &nbsp;|&nbsp; Date: 10 June 2026</div>
+    </div>
+  </div>
+  <div class="accent-bar"></div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- META -->
+    <div class="meta-grid">
+      <div class="meta-item">
+        <span class="meta-label">Company</span>
+        <span class="meta-value">InnovateUVentors</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Quoted Date</span>
+        <span class="meta-value">10 June 2026</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Project Duration</span>
+        <span class="meta-value">2 Months</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Project Title</span>
+        <span class="meta-value">AI Procurement &amp; Delay-Risk Decision System</span>
+      </div>
+    </div>
+
+    <!-- PROJECT DESCRIPTION -->
+    <div class="section-heading">Project Description</div>
+    <div class="desc-box">
+      An AI-assisted procurement planning and delay-risk analysis system built for construction project management.
+      The system automates material procurement trigger dates and activity delay-risk scoring from a project schedule,
+      featuring <strong>grouping-based material matching</strong>, <strong>holiday-aware procurement triggers</strong>,
+      <strong>scenario-based procurement simulation</strong> (low / medium / high storage capacity), and an
+      interactive <strong>Streamlit web dashboard</strong> for real-time stakeholder review and decision support.
+      Deliverables include automated procurement trigger reports, time-phased demand analysis, delay-risk scoring,
+      visual analytics charts, a downloadable PowerPoint presentation, and a one-click launch dashboard.
+    </div>
+
+    <!-- PARTICULARS & PRICING -->
+    <div class="section-heading">Particulars &amp; Pricing</div>
+    <table class="pricing-table">
+      <thead>
+        <tr>
+          <th class="sno">#</th>
+          <th>Particulars</th>
+          <th>Details</th>
+          <th>Amount (INR)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="sno">01</td>
+          <td><strong>AI Procurement &amp; Delay-Risk Decision System</strong><br>
+            <span style="font-size:12px;color:#7a8699;">
+              Full project development — engine, dashboard, reports, PPT &amp; deployment
+            </span>
+          </td>
+          <td>2 Months</td>
+          <td>₹ 40,000.00</td>
+        </tr>
+        <tr class="discount-row">
+          <td class="sno">02</td>
+          <td><strong>Direct Referral Discount</strong><br>
+            <span style="font-size:12px;">Applied on full project value</span>
+          </td>
+          <td>Referral Benefit</td>
+          <td>– ₹ 15,000.00</td>
+        </tr>
+        <tr class="total-row">
+          <td class="sno" style="color:#a8b2c1 !important; font-size:12px;"></td>
+          <td colspan="2"><strong>FINAL PAYABLE AMOUNT</strong></td>
+          <td>₹ 25,000.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- AMOUNT IN WORDS -->
+    <div class="words-box">
+      <span class="words-label">Amount in Words :</span>
+      <span class="words-value">Indian Rupees Twenty-Five Thousand Only (INR 25,000/-)</span>
+    </div>
+
+    <!-- PAYMENT SCHEDULE -->
+    <div class="section-heading">Payment Schedule</div>
+    <div class="payment-grid">
+      <div class="payment-card half">
+        <div class="pay-label">Milestone 1 — Advance</div>
+        <div class="pay-title">50% Half Payment</div>
+        <div class="pay-amount">₹ 12,500</div>
+        <div class="pay-due">Due Date: <span>15 June 2026</span></div>
+      </div>
+      <div class="payment-card full">
+        <div class="pay-label">Milestone 2 — Final</div>
+        <div class="pay-title">50% Balance Payment</div>
+        <div class="pay-amount">₹ 12,500</div>
+        <div class="pay-due">Due Date: <span>28 June 2026</span></div>
+      </div>
+    </div>
+
+    <!-- TERMS -->
+    <div class="section-heading">Terms &amp; Conditions</div>
+    <ul class="terms-list">
+      <li>This quotation is valid for <strong>15 days</strong> from the quoted date (10 June 2026).</li>
+      <li>50% advance payment is required before project kickoff by <strong>15 June 2026</strong>.</li>
+      <li>Remaining 50% balance is due upon project delivery by <strong>28 June 2026</strong>.</li>
+      <li>Referral discount of ₹15,000 is applied as a one-time benefit and is non-transferable.</li>
+      <li>Any additional feature requests beyond the agreed scope will be quoted separately.</li>
+      <li>Source code and deliverables will be handed over upon receipt of full and final payment.</li>
+      <li>All prices are inclusive of applicable taxes unless stated otherwise.</li>
+    </ul>
+
+    <!-- SIGNATURE -->
+    <div class="signature-row">
+      <div class="sig-block">
+        <div class="sig-label">Prepared By</div>
+        <div class="sig-name">InnovateUVentors</div>
+      </div>
+      <div class="sig-block">
+        <div class="sig-label">Accepted By (Client Signature)</div>
+        <div class="sig-name">&nbsp;</div>
+      </div>
+      <div class="sig-block">
+        <div class="sig-label">Date of Acceptance</div>
+        <div class="sig-name">&nbsp;</div>
+      </div>
+    </div>
+
+  </div><!-- /body -->
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div>
+      <div class="footer-brand">InnovateUVentors</div>
+      <div class="footer-note">info@metatroncubesolutions.com</div>
+    </div>
+    <div style="text-align:right;">
+      <div class="footer-note">Ref: IUV-Q1-2026 &nbsp;|&nbsp; Dated: 10 June 2026</div>
+      <div class="footer-note">This is a computer-generated quotation.</div>
+    </div>
+  </div>
+
+</div><!-- /page -->
+</body>
+</html>

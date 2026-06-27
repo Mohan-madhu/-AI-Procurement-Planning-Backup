@@ -1,0 +1,57 @@
+# START HERE - Non-Technical Guide
+
+## One-click launch
+1. Double-click `RUN_DASHBOARD.bat`
+2. Wait for browser to open automatically
+3. If browser does not open, copy the local URL shown in terminal (usually `http://localhost:8501`)
+
+## What to do inside dashboard
+1. Click **Run / Refresh Analysis** (left panel)
+2. Wait for success message
+3. Review tabs:
+   - **Executive Overview**: project-level summary
+   - **Procurement Plan**: order schedule and quantities
+   - **Delay Risk Insights**: high-risk activities
+   - **Visual Analytics**: ready presentation graphs
+   - **Download Center**: export all reports/CSV files
+
+## What the model is doing
+- Converts activity-resource assignments into time-phased demand
+- Uses lead-time ranges with conservative planning logic
+- Simulates capacity-constrained procurement in 3 scenarios (low/medium/high)
+- Scores delay risk per activity using schedule dependency + resource pressure
+
+## Notes
+- This model runs with assumption-based settings because some inputs were not provided (exact storage footprint, full working calendar, supplier cost tables).
+- Outputs are decision-support insights for planning and review.
+
+
+all the input files are in the new_inputs folder, now i will lexplain what are the files ar ethere adn what ois the hierarchy and why its used for
+
+1. RES_G.xlsx -  this file has the things main cols are activity id, predessor, successor, actitiy name, start date, end date, resource list - with this cols this document exlapmns liek teh tasks list, teh resources needded fro that task liek actovyty, the inidivffual ids ofr the each activity, the predessor and the successor activity, start and the end date for the each activity this simple has the calemdor with the activity as the main gusy which acticvyty when to start, when to ened and all liek this this fiel has
+
+2. RES_G-Activity Resource Assignments.xlsx - this file has the main cols like res_code_id activity id, atrget quantity budgeted qty, resourcetype, start date, end date - here i  woll tell teh matchign woit the fiel no 1... activity id, that each activity's start, edn date matched - this file is teh explanatin fo eth each acitity andd for each activity, whart re the materials we neede with the tsrta dat, end date, the actualy and theb teh budgeyted quantity for that resource.. , mainly the reousrce type is the main here later i will tell the whole store
+
+3. G_materials_list.xlsx - this is the file which has the partitla materials details only liek it has low data only some dta are here and in that inly some match with the things.. this has the cols like resource code, item name, category, unit, rate..  this matche by the resouercecode the 1st column witht the file 2 res id.. only soem matched are found not alll
+
+4. G_holiday-calendar_2022_2024.xlsx - this has the cols like day,date,holiday - this iflr has the canlendar of the hlidays in teh years duraion this we get frim eth interent. this si for like in this file , we need to folter onl trh holidays and then whole working we not need to include thatas the woeking dats or take that dasy into accoiunf t for that we need to ncluce thus ile. like how i ytell is like, if teh delivery takes 3 days, but indide we haev a holidat, then we the system need to shoe like4  4 days by abalyzfin the holodaiys dom this fiule
+
+5. material_codes.xlsx - the main cols are category, code ythis is differnt code,  descroiptoin, lead tome ein the range with - in teh middle al are numebrs only , priority, grouping - this file ha the firtsly we will comes with the grouping coolumn which make sthe materials or the resurces as the group of oroducts to gether, then the proority is the priority leverl to asign which differnt variant amoutn that product with priority.. and then the lead time we will use the avg of teh range if the lead time as the maximum possibility of teh lead time we will nt ramndomly use, we chise teh meidan o the lead time range, then description, code, categury just as same to detailly explain the product.. 
+
+thseas aer eth details of the 5 files we have.. now i willl explain the story ilne of what the sustem needs to do. actuay previously the ystem was doinf a thing now i will explain teh flo hoe it needs to be...
+
+this is how the fiels are and then data are interconnecte with the 5 files.. now what i need is liek the pricuremnt plan for teh trioggerring teh irders with the date of the order wiyth the lead time before so that the all the materials are deliverd exacytl y or before the activity start date.. ok now i will tell.. forstly we ned to procvesss all this fiel as the preporcessign step like to extract , format the dtaa adn teh all teh 5 fiels as only yo teh files wagt aewe needed sn use alone and then 
+2. RES_G-Activity Resource Assignments.xlsx
+this is the fiel where all started, here we need to filter only the resource tyoe wuth the ="material " alone,.. caz only fro this we are gonna plan for the pricuremn process.. so firts o this, aand then soft teh process wby th activity id and the tehmainlt the start date which starts frts at thr top liek this.. andn then now we connect this with the 1. RES_G.xlsx file with the same activity id which will like inner join , strt, end date tpp.. , keep teh teak naem too, ythe nwhat we need to find here is like the resouerce_list mainly we are gnna match liek we int have teh exact ey to match so we wil use teh groups to match that wigth the fiel 5. material_codes.xlsx  here we haev the grouping colim n with the group name, we will wiyththat grouping we will get teh mst nearest match for teh group in tfro the each actvyty ddoun, there once the group is founf the prioirity 1 prodyct in tht groupo is assigned tp that activirrty noe, all teh materal oir teh repsueced detysails tooa are mapped with the activity why even the other proiority resourcesa re also saveds with thisa sthe user will be avle to change the prioirty ofr the each actibity in future.. sonow the activiry is matched with the direct materials wth the material codes by eth hekp of the resource_kst frm 1. RES_G.xlsx ... and then here whicle mapping the reource to the acticyty, left jooin this fiel resourceifdd from the 2. RES_G-Activity Resource Assignments.xlsx with the 3. G_materials_list.xlsx and combine that dtaa too, name, ctategory, id, unit, rate too and gthen now teh story before the 5th file goes like consider a activity called A1500 that is a tyoe of material reousrce so then we gets into filter, maps with the same activuty id which has the resource list called the concrente and it matcehd with the material_codes file, then friom there we will get the most optimum lead time by finding the mediamn fo eth lead time range of teh reource list... then what we will prfesent is like consider the activity startets at the 20 of a month, if that amaped priority resource's lead time is 4 days, then at that time we will check teh 4 days bace of taht 20th for 19,18,17,16 and then we will not btinf that calendar file to see whether if these days are i neyth holdidats of the sarurday or dunday or not.. if yes, then add taht date liek increset teh date there adn the the triger date will be like 15th id holiday then 16th like this now i need the final elist of teh all proicueremmt triggers in eth separet file.. and in the dashborad too.. frist we needto streamlien thsi then i have many chanesg w iwill tell 1 by 1 tghen
+
+
+
+
+
+changes to do
+1. new material codes are added so then use that to map the materials woth the plan - i think i alrady added like thsis is in eth material_lisy file
+2. in the schedult, filter and train the model only with the material alone not the other resources - only the material tyoe of reource activity are ued for the procuremtn not the others
+3. compare the date with the plan fir teh require date, the for that material lead time from eth codes, then place the trigger with past to thaht lead time - this too done i cehck tcheck once
+4. the scenario.... only take the medium scenario for yhe product storage warehouse, no need to take the all the scernarios for the outpt only
+5. in the dashbaord show alll like show all trhe datses not only the revcent trigers of the pasrt tugiiggwers in ethat dashbaord shwo that alll the dayas theree no issues.in the dashboard show the full data.. not the only recents
+

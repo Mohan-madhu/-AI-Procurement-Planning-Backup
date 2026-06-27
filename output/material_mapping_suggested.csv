@@ -1,0 +1,30 @@
+rsrc_id,rsrc_name,mapped_material_code,mapped_material_desc,mapping_score,mapping_confidence
+R-48,G_Concrete,MAS-BLK-SOL,Solid Concrete Blocks,0.397,medium
+R-49,G_Wood shuttering,FRM-OIL,Shuttering Oil,0.442,medium
+R-51,G_Stone foundation,MAS-LAT-STN,Laterite Stone,0.326,low
+R-52,G_Concrete blocks,MAS-BLK-SOL,Solid Concrete Blocks,0.71,high
+R-54,G_Plaster,FIN-PLS-GYP,Gypsum Plaster,0.568,medium
+R-55,G_Rough cement plaster,FIN-PLS-CEM,Cement Plaster,0.706,high
+R-56,G_Patty band,PLB-TNK-WAT,Water Tank,0.159,low
+R-57,G_Premium emulsion paint,FIN-PNT-INT,Interior Paint,0.328,low
+R-58,G_Apex paint,FIN-PNT-EXT,Exterior Paint,0.432,medium
+R-59,G_marble,FIN-PLS-GYP,Gypsum Plaster,0.127,low
+R-60,G_Granite,CON-AGG-20,Coarse Aggregate 20mm,0.14,low
+R-61,G_ceramic tiles,FIN-TIL-WAL,Wall Tiles,0.413,medium
+R-62,G_heavy duty parking tile,FRM-OIL,Shuttering Oil,0.179,low
+R-63,G_stone cladding,MAS-LAT-STN,Laterite Stone,0.333,low
+R-64,G_Vitrified tiles,FIN-TIL-FLR,Floor Tiles,0.392,medium
+R-65,G_SS railing,DOW-GLS,Glass Panel,0.183,low
+R-66,G_MS grills,FIN-TIL-WAL,Wall Tiles,0.133,low
+R-67,G_Teakwood,FRM-TMB-SFT,Softwood Timber,0.14,low
+R-68,G_Veneer,FIN-PLS-CEM,Cement Plaster,0.127,low
+R-69,G_laminate with acrylic sheet,MAS-LAT-STN,Laterite Stone,0.147,low
+R-70,G_Wooden window,DOW-DR-WDN,Wooden Door,0.459,medium
+R-71,G_WP - chip concrete,MAS-BLK-SOL,Solid Concrete Blocks,0.301,low
+R-72,G_Gypsum board,FIN-PLS-GYP,Gypsum Plaster,0.442,medium
+R-73,G_Gypsum cove,FIN-PLS-GYP,Gypsum Plaster,0.424,medium
+R-74,G_laminate wooden paneling,DOW-DR-WDN,Wooden Door,0.295,low
+R-75,G_strip light,ELE-LGT-LED,LED Light,0.408,medium
+R-76,G_LED light,ELE-LGT-LED,LED Light,0.965,high
+R-77,G_LED tube light,ELE-LGT-LED,LED Light,0.685,high
+R-78,G_hanging light,ELE-LGT-LED,LED Light,0.392,medium

@@ -1,0 +1,23 @@
+Code,Item,Category,Unit,Rate
+R-48,G_Concrete,Material,Cubic Metre,8/d
+R-49,G_Wood shuttering,Material,Square meter,8/d
+R-51,G_Stone foundation,Material,Cubic Metre,8/d
+R-52,G_Concrete blocks,Material,Square meter,8/d
+R-54,G_Plaster,Material,Square meter,8/d
+R-55,G_Rough cement plaster,Material,Square meter,8/d
+R-56,G_Patty band,Material,Running meter,8/d
+R-57,G_Premium emulsion paint,Material,Square meter,8/d
+R-58,G_Apex paint,Material,Square meter,8/d
+R-59,G_marble,Material,Square meter,8/d
+R-60,G_Granite,Material,Square meter,8/d
+R-61,G_ceramic tiles,Material,Square meter,8/d
+R-62,G_heavy duty parking tile,Material,Square meter,8/d
+R-63,G_stone cladding,Material,Square meter,8/d
+R-64,G_Vitrified tiles,Material,Square meter,8/d
+R-65,G_SS railing,Material,Running meter,8/d
+R-66,G_MS grills,Material,Square meter,8/d
+R-67,G_Teakwood,Material,Square meter,8/d
+R-68,G_Veneer,Material,Square meter,8/d
+R-69,G_laminate with acrylic sheet,Material,Square meter,8/d
+R-70,G_Wooden window,Material,Square meter,8/d
+R-71,G_WP - chip concrete,Material,Square meter,8/d
