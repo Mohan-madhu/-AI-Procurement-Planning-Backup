@@ -1,0 +1,14 @@
+Gnanasundar AI Model full backup
+Created: 2026-07-27 08:49:37
+Root: D:\2026\Gnanasunsar-AI-Model
+
+ZIP files:
+- old_code_source_backup.zip: parent/root app files outside project_new
+- new_code_source_backup.zip: project_new source/data excluding build outputs/caches/packages
+- package_code_backup.zip: packaging/build/installer source scripts only
+
+Excluded: .git, .venv, venv, env, node_modules, __pycache__, build, dist, installer_output, .tools, cache folders, .zip, .rar, .7z, .pyc, .pyo, .log
+
+Git commits at backup time:
+- parent: c6aa75e
+- project_new: 07fdfb3
